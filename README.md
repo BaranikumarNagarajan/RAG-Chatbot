@@ -125,7 +125,4 @@ docker run --rm -p 8000:8000 --env-file .env ghcr.io/<OWNER>/rag_powered_doc_que
 
 Use docker-compose.prod.yml to reference the published image for production.
 
-🧾 License
 
-No license specified.
-Before making the project public, add a LICENSE file (e.g., MIT, Apache 2.0, GPL-3.0).
